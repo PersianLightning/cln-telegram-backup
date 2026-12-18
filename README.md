@@ -34,7 +34,7 @@
 مخزن را روی سرور کلون کنید و فایل تنظیمات `.env` را از روی نمونه بسازید:
 
 ```bash
-git clone https://github.com/Ali2kCom/cln-telegram-backup.git
+git clone https://github.com/PersianLightning/cln-telegram-backup.git
 cd cln-telegram-backup
 cp .env.example .env
 nano .env
